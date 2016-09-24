@@ -40,3 +40,7 @@ si gpg ne marche pas, via la ligne de commande:
 Installer Polymer
 
 https://www.polymer-project.org/1.0/start/first-element/intro
+
+Installer PostgeSQL en ligne de commande
+
+brew install postgresql
