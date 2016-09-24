@@ -18,9 +18,25 @@ Pas de Merge avec le Master, prérogative d Adil
 
 Dans le cas ou l'on souhaite explorer une branche on ajoute dans le nom WIP_
 
-Interdiction de réecrire l'historique à partir du moment que je push //=> rebase-o dub master en local, pas de submit s'ils ne sont pas propres.
+Interdiction de réécrire l'historique à partir du moment que je push //=> rebase-o dub master en local, pas de submit s'ils ne sont pas propres.
 
 git.ignore: on met dedans tous les fichier IOS / et aussi tous les fichier de mots de passe
 
-Home brew to install en ligne de commande sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+Home brew to install en ligne de commande 
+sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 
+Installer la dernière version de Node:  v4.5.0 (includes npm 2.15.9)
+
+lien https://nodejs.org/en/download/
+
+Installer RVM pour Ruby
+
+lien http://rvm.io/
+
+si gpg ne marche pas, via la ligne de commande:
+
+\curl -sSL https://get.rvm.io | bash -s stable
+
+Installer Polymer
+
+https://www.polymer-project.org/1.0/start/first-element/intro
