@@ -44,3 +44,10 @@ https://www.polymer-project.org/1.0/start/first-element/intro
 Installer PostgeSQL en ligne de commande
 
 brew install postgresql
+
+
+Créer les users
+
+which createuser
+createuser Eki-Keynote --login --createdb --pwprompt
+
