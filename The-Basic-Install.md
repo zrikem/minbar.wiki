@@ -20,7 +20,7 @@ Dans le cas ou l'on souhaite explorer une branche on ajoute dans le nom WIP_
 
 Interdiction de réécrire l'historique à partir du moment que je push //=> rebase-o dub master en local, pas de submit s'ils ne sont pas propres.
 
-git.ignore: on met dedans tous les fichier IOS / et aussi tous les fichier de mots de passe
+git.ignore: on met dedans tous les fichier DS_Store / et aussi tous les fichier de mots de passe
 
 **Home Brew**
 
