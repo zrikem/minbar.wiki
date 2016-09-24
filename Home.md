@@ -22,12 +22,18 @@ Interdiction de réécrire l'historique à partir du moment que je push //=> reb
 
 git.ignore: on met dedans tous les fichier IOS / et aussi tous les fichier de mots de passe
 
+**Home Brew**
+
 Home brew to install en ligne de commande 
 sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+
+**Node**
 
 Installer la dernière version de Node:  v4.5.0 (includes npm 2.15.9)
 
 lien https://nodejs.org/en/download/
+
+**RVM**
 
 Installer RVM pour Ruby
 
@@ -37,17 +43,22 @@ si gpg ne marche pas, via la ligne de commande:
 
 \curl -sSL https://get.rvm.io | bash -s stable
 
-Installer Polymer
+**Polymer**
 
-https://www.polymer-project.org/1.0/start/first-element/intro
+Lien https://www.polymer-project.org/1.0/start/first-element/intro
+
+
+**Postgre**
 
 Installer PostgeSQL en ligne de commande
 
 brew install postgresql
 
-
 Créer les users
 
 which createuser
 createuser Eki-Keynote --login --createdb --pwprompt
+
+alias pgsqlstart="pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start"
+alias pgsqlstop="pg_ctl -D /usr/local/var/postgres stop -s -m fast"
 
