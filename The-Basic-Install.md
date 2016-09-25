@@ -47,6 +47,7 @@ si gpg ne marche pas, via la ligne de commande:
 
 Lien https://www.polymer-project.org/1.0/start/first-element/intro
 
+ne pas hésiter a sudo sur mac pour forcer l'installation si npm ne répond pas
 
 **Postgre**
 
